@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa025/tls/v1/juan/142
+seq: 142
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 但皆用定時所當度數立算求定時春秋分距午黃道度求定時午位黃赤距緯求定時黃道與子午圈交角求定時午位黃道宮度求定時午位黃道高弧求定時黃平象限距午度分求定時黃平象限宮度求定時月距限置太陽黃道經度加減近時東西差依定時距分加減號為定時太陰黃道經度餘同前定時太陰黃道經度與定時黃平象限宮度相減為定時月距限度求定時限距地高求定時太陰高弧求定時黃道與高弧交角求定時白道與高弧交角求定時高下差求定時東西差求定時南北差前未得定時不必求南北差至此然後求之以定食分
+  hash: sha256:403482bfe044cc5f1a26cd09a9026d7f359f28d8e8f7f255f6d75fdbd8f6b05e
+metadata:
+  title: 推步法解
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa025.xml
+hash: sha256:a653f5baa8fbc28ece226e8a36b11e69b58b07fdf552f8a432c6b67740873375

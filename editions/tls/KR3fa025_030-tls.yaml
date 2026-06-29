@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa025/tls/v1/juan/30
+seq: 30
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 距度表按二分二至分順逆列之二分後各宫列於上三宫至五宫爲春分後係北緯九宫至十一宫爲秋分後係南緯二至後各宫列於下六宫至八宫爲夏至後係北緯初宫至二宫爲冬至後係南緯太陽實行在上六宫則用右行順度在下六宫則用左行逆度用表之法以實行之宫對實行之度其縱横相遇之數即爲所求之距度也假如太陽實行七宫一十一度于下列七宫對左行一十一度横查之一十七度三十分二十九秒係北緯又如實行十一宫八度于上列十一宫對右行八度横查之二十一度四十一分二十五秒係南緯表只列整度其分數用中比例法求之
+  hash: sha256:90543ff54abf39ed398363f5d60190f1c5b53e24f4abb61d0e9737167ed7ba15
+metadata:
+  title: 推步法解
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa025.xml
+hash: sha256:e828cae9a0d8bd033e0e4cbc42f15350a05e9defa46da637664e082b7dbb401d

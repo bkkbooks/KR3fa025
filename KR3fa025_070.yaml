@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa025/tls/v1/juan/70
+seq: 70
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 行速節氣縮與閏不相值故也推步法解卷二終
+  hash: sha256:be494a2f865c252223329a3f1cf6e44ebf2b96ab8e58b6aa9cb297a878ca90c0
+metadata:
+  title: 推步法解
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa025.xml
+hash: sha256:2a8c9bb793e4ad042e7383540404f4bbfd3f50b22235945611e4507ac6df33c3

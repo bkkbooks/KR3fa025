@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fa025/tls/v1/juan/224
+seq: 224
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 祚志
+  hash: sha256:f3e47a38b0c4a5c8ea43d14abcf9ca581f1781bd4a7f601dda2f9f19146fec78
+metadata:
+  title: 推步法解
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fa025.xml
+hash: sha256:ce72fe9101757c5ca4eb724e38fbb37763a6f55576bb1e55aa422c9d5e8bdf0f
